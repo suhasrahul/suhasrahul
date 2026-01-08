@@ -1,4 +1,13 @@
-## Hi there 👋
+# Hi, I'm Suhas 👋
+
+MS Information Systems student and data geek who enjoys building ML models and tinkering with homelabs. (it's wired combination but they intrest me 🤓. 
+
+## Interests
+
+🤓 Machine Learning & Data Analytics  
+🏠 Self-Hosting & Homelab Projects  
+🔐 Network Security & Infrastructure  
+⚙️ Automation & Scripting
 
 <!--
 **suhasrahul/suhasrahul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
