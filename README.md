@@ -1,35 +1,64 @@
-# Hi, I'm Suhas 👋
+<a href="https://suhasrahul.github.io">
+  <img src="assets/banner.svg" width="100%" alt="Suhas Rahul Sachidanandan · ML engineer · computer vision · on-device and agentic AI">
+</a>
 
-MS Information Systems student and data geek who enjoys building ML models and tinkering with homelabs. (it's wired combination but they intrest me 🤓. 
+<p align="center">
+  <a href="https://suhasrahul.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-suhasrahul.github.io-ff7ac6?style=for-the-badge&labelColor=1a1230"></a>
+  <a href="https://www.linkedin.com/in/suhasrahul"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-suhasrahul-c4a7ff?style=for-the-badge&labelColor=1a1230"></a>
+  <a href="https://suhasrahul.github.io/resume.pdf"><img alt="Résumé" src="https://img.shields.io/badge/résumé-pdf-ffb36b?style=for-the-badge&labelColor=1a1230"></a>
+  <a href="mailto:suhasrahulac@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-say_hi-9cffb0?style=for-the-badge&labelColor=1a1230"></a>
+</p>
 
-## Interests
+<img src="assets/terminal.svg" width="100%" alt="cat now.txt: Gen AI/ML developer at Saayam For All; shipping HueInvert 2.0; building an explainable offline AI photo editor; running always-on AI agents on my Proxmox homelab. 4 hackathon builds, 2 papers, 12 projects, 3.9 M.S. GPA.">
 
-🤓 Machine Learning & Data Analytics  
-🏠 Self-Hosting & Homelab Projects  
-🔐 Network Security & Infrastructure  
-⚙️ Automation & Scripting
+I build **computer vision, on-device AI and agentic LLM systems** that explain themselves
+and run where the data lives. 🎓 M.S. Information Systems, Cleveland State (3.9) ·
+B.E. Computer Science, VTU.
 
-## Projects
+## ✦ featured builds
 
-<a href="https://github.com/suhasrahul/HueInvert"><img src="https://raw.githubusercontent.com/suhasrahul/HueInvert/main/docs/icon.png" width="56" align="left" alt="HueInvert icon"></a>
+<p align="center">
+  <a href="https://github.com/suhasrahul/HueInvert"><img src="assets/card-hueinvert.svg" width="49%" alt="HueInvert"></a>
+  <a href="https://github.com/suhasrahul/hoardr"><img src="assets/card-hoardr.svg" width="49%" alt="HOARDR"></a>
+  <a href="https://suhasrahul.github.io/#projects"><img src="assets/card-photo-editor.svg" width="49%" alt="Explainable AI Photo Editor"></a>
+  <a href="https://github.com/ovevayrus/dealdesk-local"><img src="assets/card-dealdesk.svg" width="49%" alt="DealDesk Local"></a>
+  <a href="https://github.com/suhasrahul/silent-breakage-agent"><img src="assets/card-a11y-agent.svg" width="49%" alt="Accessibility Regression Agent"></a>
+  <a href="https://suhasrahul.github.io/#projects"><img src="assets/card-homelab.svg" width="49%" alt="Self-hosted AI agents"></a>
+</p>
 
-**[HueInvert](https://github.com/suhasrahul/HueInvert)**: hue-preserving dark mode for any single macOS window. Press `ctrl + I` and the window goes dark while red stays red and blue stays blue. Built for light sensitivity, low vision and eye strain. Swift · ScreenCaptureKit · Metal · SwiftUI · [Download ↗](https://github.com/suhasrahul/HueInvert/releases/latest)
+## ✦ hackathons · san francisco, fall 2026
 
-<br clear="left">
+| | event | build | role |
+|---|---|---|---|
+| 🛍️ | tokens& × AWS Personal Agents | [**HOARDR**](https://github.com/suhasrahul/hoardr) · [live demo ↗](https://hoardr.vercel.app) | team of 2 |
+| 💼 | Dell × NVIDIA AI Hackathon | [**DealDesk Local**](https://github.com/ovevayrus/dealdesk-local) | team of 5 · local agent platform lead |
+| ♿ | Cline × Parallel × Composio Open Source AI Week | [**Accessibility Regression Agent**](https://github.com/suhasrahul/silent-breakage-agent) | solo |
+| 👗 | Cline × Parallel × Composio Open Source AI Week | [**Fashion Finder Agent**](https://github.com/suhasrahul/fashion-finder-bot) | team · Telegram bot owner |
 
-More projects on my portfolio: **[suhasrahul.github.io](https://suhasrahul.github.io/#projects)**
+## ✦ research
 
-<!--
-**suhasrahul/suhasrahul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **Prediction of Stock Price Using Machine Learning Technique** · TIJER, May 2023 · [DOI 10.1729/Journal.36611 ↗](http://doi.one/10.1729/Journal.36611)
+- **Near Field Communication, Its Vulnerability and Countermeasures** · IRJET, July 2023
 
-Here are some ideas to get you started:
+## ✦ toolbox
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,flutter,dart,swift,rust,cpp,ts&perline=11&theme=dark" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, Flutter, Dart, Swift, Rust, C++, TypeScript"><br>
+  <img src="https://skillicons.dev/icons?i=nextjs,docker,linux,aws,azure,mysql,mongodb,git,bash,vercel&perline=10&theme=dark" alt="Next.js, Docker, Linux, AWS, Azure, MySQL, MongoDB, Git, Bash, Vercel">
+</p>
+
+<p align="center"><sub>
+  <b>agentic ai</b> LangGraph · vLLM · Ollama · Groq · Gemini · OpenClaw · Hermes Agent · tool calling · evals
+  &nbsp;·&nbsp; <b>vision</b> GLSL shaders · MediaPipe · MobileNetV3 · INT8 quantization
+  &nbsp;·&nbsp; <b>homelab</b> Proxmox · LXC · Pi-hole · Jellyfin
+  &nbsp;·&nbsp; <b>certs</b> AWS Cloud Practitioner · Azure AZ-900 · CCNA
+</sub></p>
+
+## ✦ contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/suhasrahul/suhasrahul/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/suhasrahul/suhasrahul/output/snake-light.svg" width="100%" alt="contribution graph being eaten by a snake">
+</picture>
+
+<p align="center"><sub>☕ built with coffee and lo-fi · art generated by <a href="assets/generate.py">assets/generate.py</a></sub></p>

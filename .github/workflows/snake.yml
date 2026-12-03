@@ -1,0 +1,32 @@
+name: Contribution snake
+
+# Redraws the lo-fi contribution snake every 12 hours into the `output` branch.
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#ff7ac6&color_dots=#1a1230,#3a2a5c,#6b3fa0,#b04f7c,#ff9cc2&color_dot_border=#0d1117&color_background=#0d1117
+            dist/snake-light.svg?color_snake=#b04f7c&color_dots=#ebedf0,#e3d4ff,#c4a7ff,#ff9cc2,#ff7ac6
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "Update contribution snake"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

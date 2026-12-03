@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="200" viewBox="0 0 420 200" role="img" aria-label="DealDesk Local: Private pricing agent for enterprise sales. Qwen3.6 served locally with vLLM on a Dell Pro Max GB10; nothing leaves the machine.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#241A3D"/><stop offset="1" stop-color="#1A1230"/></linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C4A7FF"/><stop offset="1" stop-color="#C4A7FF" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="419" height="199" rx="16" fill="url(#bg)" stroke="#FFFFFF" stroke-opacity=".12"/>
+  <rect x="16" y="0" width="388" height="2" fill="url(#edge)"/>
+  <rect x="22" y="20" width="46" height="46" rx="12" fill="#C4A7FF" fill-opacity=".16"/><text x="45" y="52" text-anchor="middle" font-size="24">💼</text>
+  <text x="82" y="40" font-family="'JetBrains Mono','SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="17" font-weight="700" fill="#FFF4E6">DealDesk Local</text>
+  <text x="82" y="60" font-family="'JetBrains Mono','SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="11.5" fill="#C4A7FF">Dell × NVIDIA hackathon · Oct 2026</text>
+  <text x="22" y="96" font-family="'IBM Plex Sans',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#FFF4E6" fill-opacity=".82"><tspan x="22" dy="0">Private pricing agent for enterprise sales. Qwen3.6</tspan><tspan x="22" dy="19">served locally with vLLM on a Dell Pro Max GB10;</tspan><tspan x="22" dy="19">nothing leaves the machine.</tspan></text>
+  <g font-family="'JetBrains Mono','SF Mono','Cascadia Mono',Menlo,Consolas,monospace" font-size="11" fill="#FFF4E6"><rect x="22" y="160" width="47" height="22" rx="11" fill="#C4A7FF" fill-opacity=".13"/><text x="45" y="175" text-anchor="middle">vLLM</text><rect x="75" y="160" width="68" height="22" rx="11" fill="#C4A7FF" fill-opacity=".13"/><text x="109" y="175" text-anchor="middle">Qwen3.6</text><rect x="149" y="160" width="76" height="22" rx="11" fill="#C4A7FF" fill-opacity=".13"/><text x="187" y="175" text-anchor="middle">OpenClaw</text><rect x="231" y="160" width="68" height="22" rx="11" fill="#C4A7FF" fill-opacity=".13"/><text x="265" y="175" text-anchor="middle">FastAPI</text></g>
+</svg>
