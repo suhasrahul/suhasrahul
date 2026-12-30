@@ -4,8 +4,7 @@
 
 <p align="center">
   <a href="https://suhasrahul.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/portfolio-suhasrahul.github.io-ff7ac6?style=for-the-badge&labelColor=1a1230"></a>
-  <a href="https://www.linkedin.com/in/suhasrahul"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-suhasrahul-c4a7ff?style=for-the-badge&labelColor=1a1230"></a>
-  <a href="https://suhasrahul.github.io/resume.pdf"><img alt="Résumé" src="https://img.shields.io/badge/résumé-pdf-ffb36b?style=for-the-badge&labelColor=1a1230"></a>
+  <a href="https://www.linkedin.com/in/suhasrahul"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-suhasrahul-c4a7ff?style=for-the-badge&labelColor=1a1230">
   <a href="mailto:suhasrahulac@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-say_hi-9cffb0?style=for-the-badge&labelColor=1a1230"></a>
 </p>
 
